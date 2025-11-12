@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quản lý File</string>
+    <string name="images">Hình ảnh</string>
+    <string name="videos">Video</string>
+    <string name="music">Âm nhạc</string>
+    <string name="documents">Tài liệu</string>
+    <string name="archives">Nén</string>
+    <string name="apps">Ứng dụng</string>
+    <string name="no_files">Không có file nào</string>
+    <string name="delete_confirm">Bạn có chắc chắn muốn xóa file này không?</string>
+    <string name="delete">Xóa</string>
+    <string name="cancel">Hủy</string>
+    <string name="deleted_successfully">Đã xóa file thành công</string>
+    <string name="delete_failed">Không thể xóa file</string>
+</resources>
